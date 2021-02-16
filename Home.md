@@ -1,6 +1,6 @@
 # Welcome to the MijiaTemp wiki!
 
-This is an unofficial Android app for Xiaomi Mijia, ClearGrass, Qinging Bluetooth hygrothermograph devices.
+This is an [unofficial Android app](https://play.google.com/store/apps/details?id=com.smrtprjcts.mijiabt&hl=hu&gl=US) for Xiaomi Mijia, ClearGrass, Qinging Bluetooth hygrothermograph devices.
 You can use it on a Bluetooth capable Android phone/tablet/tvbox.
 
 ## SUPPORTED DEVICES
@@ -17,9 +17,11 @@ You can use it on a Bluetooth capable Android phone/tablet/tvbox.
 * save the values into local database 
 * show these database saved values in chart
 * sync device history values to database (Pro exclusive, only supported devices)
+* sync and read the time with the supported sensors
+* fetch the stored values from the supported sensors
 * set offset values to fix device inaccuracies
 * alarm if temperature/humidity/battery above/below the configured threshold values (Pro version exclusive)
-* remote reporting into your private free ThingSpeak 'cloud' account * (you can check the values with 3rd party apps far away from the device and/or integrate it to IFTTT automatization system)
+* remote reporting into your free [ThingSpeak](https://thingspeak.com/) cloud account
 * Kustom KWGT widget creator support for unique widgets. Widgets have the values you want and look as you like (Pro version exclusive)
 
 ### Trial: 
@@ -31,3 +33,7 @@ You can use it on a Bluetooth capable Android phone/tablet/tvbox.
 * E-mail
 * Pushover service to receive instant push notifications on your clients 
 * Pushbullet services to receive instant push notifications on your clients 
+
+### ThingSpeak
+You can check the values from browser or with 3rd party apps far away from the sensors and/or integrate it to IFTTT automatization system.
+You can use it private or public way like [these](https://thingspeak.com/channels/public) ones.
