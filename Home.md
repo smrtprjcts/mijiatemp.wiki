@@ -22,7 +22,9 @@ You can use it on a Bluetooth capable Android phone/tablet/tvbox.
 * remote reporting into your private free ThingSpeak 'cloud' account * (you can check the values with 3rd party apps far away from the device and/or integrate it to IFTTT automatization system)
 * Kustom KWGT widget creator support for unique widgets. Widgets have the values you want and look as you like (Pro version exclusive)
 
-FYI: after one week trial the app only works with purchased ThingSpeak Integration (available in app)
+### Trial: 
+ - after one week trial the app only works with purchased 'ThingSpeak Integration' (available in app)
+ - after one week trial the widget only works witn Pro version
 
 ### Alarm types (Pro version exclusive)
 * Local notification
